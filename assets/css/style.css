@@ -123,7 +123,7 @@
     to { transform: rotate(360deg); }
 }
 
-#firebase-otp-message {
+.firebase-otp-message {
     margin-top: 20px;
     padding: 12px;
     border-radius: 10px;
@@ -132,14 +132,14 @@
     display: none;
 }
 
-#firebase-otp-message.error {
+.firebase-otp-message.error {
     display: block;
     background: #fef2f2;
     color: var(--error-color);
     border: 1px solid #fee2e2;
 }
 
-#firebase-otp-message.success {
+.firebase-otp-message.success {
     display: block;
     background: #f0fdf4;
     color: var(--success-color);
